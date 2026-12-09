@@ -1,0 +1,11 @@
+command_id: 6F1.612.22583B|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_FUEL_TANK2: 19
+  response: 612F10462583B13
+- expected_values:
+    COOPER_FUEL_TANK2: 20
+  response: 612F10462583B14
+- expected_values:
+    COOPER_FUEL_TANK2: 21
+  response: 612F10462583B15

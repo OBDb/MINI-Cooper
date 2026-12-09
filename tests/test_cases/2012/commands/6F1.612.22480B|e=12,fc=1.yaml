@@ -1,0 +1,29 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_PEDAL_POS: 0
+  response: 612F10562480B0000
+- expected_values:
+    COOPER_PEDAL_POS: 39.73389
+  response: 612F10562480B0CB7
+- expected_values:
+    COOPER_PEDAL_POS: 78.19824
+  response: 612F10562480B1906
+- expected_values:
+    COOPER_PEDAL_POS: 100
+  response: 612F10562480B3069
+- expected_values:
+    COOPER_PEDAL_POS: 100
+  response: 612F10562480B30D2
+- expected_values:
+    COOPER_PEDAL_POS: 100
+  response: 612F10562480B31A4
+- expected_values:
+    COOPER_PEDAL_POS: 100
+  response: 612F10562480B3690
+- expected_values:
+    COOPER_PEDAL_POS: 100
+  response: 612F10562480B441A
+- expected_values:
+    COOPER_PEDAL_POS: 100
+  response: 612F10562480B46F9

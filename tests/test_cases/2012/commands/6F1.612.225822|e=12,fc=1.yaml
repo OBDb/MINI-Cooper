@@ -1,0 +1,29 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_OIL_TEMP_V2: 46
+  response: 612F1046258226A
+- expected_values:
+    COOPER_OIL_TEMP_V2: 59
+  response: 612F10462582277
+- expected_values:
+    COOPER_OIL_TEMP_V2: 69
+  response: 612F10462582281
+- expected_values:
+    COOPER_OIL_TEMP_V2: 82
+  response: 612F1046258228E
+- expected_values:
+    COOPER_OIL_TEMP_V2: 90
+  response: 612F10462582296
+- expected_values:
+    COOPER_OIL_TEMP_V2: 93
+  response: 612F10462582299
+- expected_values:
+    COOPER_OIL_TEMP_V2: 99
+  response: 612F1046258229F
+- expected_values:
+    COOPER_OIL_TEMP_V2: 101
+  response: 612F104625822A1
+- expected_values:
+    COOPER_OIL_TEMP_V2: 104
+  response: 612F104625822A4
