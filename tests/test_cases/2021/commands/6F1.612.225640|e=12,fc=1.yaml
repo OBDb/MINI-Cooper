@@ -1,0 +1,29 @@
+command_id: 6F1.612.225640|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_LAMBDA_PROBE: 0.97876
+  response: 612F1056256400FA9
+- expected_values:
+    COOPER_LAMBDA_PROBE: 0.98926
+  response: 612F1056256400FD4
+- expected_values:
+    COOPER_LAMBDA_PROBE: 0.99341
+  response: 612F1056256400FE5
+- expected_values:
+    COOPER_LAMBDA_PROBE: 1.00269
+  response: 612F105625640100B
+- expected_values:
+    COOPER_LAMBDA_PROBE: 1.00732
+  response: 612F105625640101E
+- expected_values:
+    COOPER_LAMBDA_PROBE: 1.01001
+  response: 612F1056256401029
+- expected_values:
+    COOPER_LAMBDA_PROBE: 1.01147
+  response: 612F105625640102F
+- expected_values:
+    COOPER_LAMBDA_PROBE: 1.02271
+  response: 612F105625640105D
+- expected_values:
+    COOPER_LAMBDA_PROBE: 1.70801
+  response: 612F1056256401B54

@@ -1,0 +1,29 @@
+command_id: 6F1.612.224436|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_4436: 1685
+  response: 612F1056244360695
+- expected_values:
+    COOPER_4436: 2482
+  response: 612F10562443609B2
+- expected_values:
+    COOPER_4436: 2484
+  response: 612F10562443609B4
+- expected_values:
+    COOPER_4436: 2498
+  response: 612F10562443609C2
+- expected_values:
+    COOPER_4436: 2500
+  response: 612F10562443609C4
+- expected_values:
+    COOPER_4436: 2502
+  response: 612F10562443609C6
+- expected_values:
+    COOPER_4436: 2512
+  response: 612F10562443609D0
+- expected_values:
+    COOPER_4436: 2528
+  response: 612F10562443609E0
+- expected_values:
+    COOPER_4436: 2582
+  response: 612F1056244360A16

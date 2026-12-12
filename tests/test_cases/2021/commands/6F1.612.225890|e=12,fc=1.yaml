@@ -1,0 +1,11 @@
+command_id: 6F1.612.225890|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_COOLANT_OUTLET: -0.75
+  response: 612F1046258903F
+- expected_values:
+    COOPER_COOLANT_OUTLET: 0
+  response: 612F10462589040
+- expected_values:
+    COOPER_COOLANT_OUTLET: 0.75
+  response: 612F10462589041

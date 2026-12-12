@@ -1,0 +1,32 @@
+command_id: 6F1.612.225805|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_ECT_DME: 28.35
+  response: 612F1056258050BC7
+- expected_values:
+    COOPER_ECT_DME: 28.95
+  response: 612F1056258050BCD
+- expected_values:
+    COOPER_ECT_DME: 29.55
+  response: 612F1056258050BD3
+- expected_values:
+    COOPER_ECT_DME: 30.95
+  response: 612F1056258050BE1
+- expected_values:
+    COOPER_ECT_DME: 35.25
+  response: 612F1056258050C0C
+- expected_values:
+    COOPER_ECT_DME: 35.95
+  response: 612F1056258050C13
+- expected_values:
+    COOPER_ECT_DME: 37.55
+  response: 612F1056258050C23
+- expected_values:
+    COOPER_ECT_DME: 39.45
+  response: 612F1056258050C36
+- expected_values:
+    COOPER_ECT_DME: 40.25
+  response: 612F1056258050C3E
+- expected_values:
+    COOPER_ECT_DME: 40.35
+  response: 612F1056258050C3F

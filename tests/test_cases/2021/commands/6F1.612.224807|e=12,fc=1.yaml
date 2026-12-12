@@ -1,0 +1,29 @@
+command_id: 6F1.612.224807|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_RPM: 0
+  response: 612F1056248070000
+- expected_values:
+    COOPER_RPM: 716.5
+  response: 612F1056248070599
+- expected_values:
+    COOPER_RPM: 795
+  response: 612F1056248070636
+- expected_values:
+    COOPER_RPM: 881.5
+  response: 612F10562480706E3
+- expected_values:
+    COOPER_RPM: 899.5
+  response: 612F1056248070707
+- expected_values:
+    COOPER_RPM: 1151
+  response: 612F10562480708FE
+- expected_values:
+    COOPER_RPM: 1267
+  response: 612F10562480709E6
+- expected_values:
+    COOPER_RPM: 1457
+  response: 612F1056248070B62
+- expected_values:
+    COOPER_RPM: 1599
+  response: 612F1056248070C7E
