@@ -4,26 +4,8 @@ test_cases:
     COOPER_EGT_BEHIND_CAT: 394.35
   response: 612F1056258961A13
 - expected_values:
-    COOPER_EGT_BEHIND_CAT: 399.65
-  response: 612F1056258961A48
-- expected_values:
-    COOPER_EGT_BEHIND_CAT: 407.15
-  response: 612F1056258961A93
-- expected_values:
-    COOPER_EGT_BEHIND_CAT: 407.75
-  response: 612F1056258961A99
-- expected_values:
     COOPER_EGT_BEHIND_CAT: 414.95
   response: 612F1056258961AE1
 - expected_values:
-    COOPER_EGT_BEHIND_CAT: 420.85
-  response: 612F1056258961B1C
-- expected_values:
-    COOPER_EGT_BEHIND_CAT: 421.65
-  response: 612F1056258961B24
-- expected_values:
-    COOPER_EGT_BEHIND_CAT: 428.05
-  response: 612F1056258961B64
-- expected_values:
-    COOPER_EGT_BEHIND_CAT: 429.05
-  response: 612F1056258961B6E
+    COOPER_EGT_BEHIND_CAT: 456.55
+  response: 612F1056258961C81

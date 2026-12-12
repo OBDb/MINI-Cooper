@@ -7,8 +7,8 @@ test_cases:
     COOPER_IBS_VOLTAGE: 12.299
   response: 612F105625853300B
 - expected_values:
-    COOPER_IBS_VOLTAGE: 14.576
-  response: 612F10562585338F0
-- expected_values:
     COOPER_IBS_VOLTAGE: 14.617
   response: 612F1056258533919
+- expected_values:
+    COOPER_IBS_VOLTAGE: 14.842
+  response: 612F10562585339FA
