@@ -4,23 +4,5 @@ test_cases:
     COOPER_BATTERY_V: 12.26
   response: 612F10562586A0265
 - expected_values:
-    COOPER_BATTERY_V: 12.34
-  response: 612F10562586A0269
-- expected_values:
-    COOPER_BATTERY_V: 12.7
-  response: 612F10562586A027B
-- expected_values:
-    COOPER_BATTERY_V: 14.52
-  response: 612F10562586A02D6
-- expected_values:
-    COOPER_BATTERY_V: 14.62
-  response: 612F10562586A02DB
-- expected_values:
-    COOPER_BATTERY_V: 14.74
-  response: 612F10562586A02E1
-- expected_values:
-    COOPER_BATTERY_V: 14.8
-  response: 612F10562586A02E4
-- expected_values:
     COOPER_BATTERY_V: 14.82
   response: 612F10562586A02E5

@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     COOPER_COOLANT_OUTLET: 0.75
   response: 612F10462589041
+- expected_values:
+    COOPER_COOLANT_OUTLET: 11.25
+  response: 612F1046258904F
+- expected_values:
+    COOPER_COOLANT_OUTLET: 12
+  response: 612F10462589050

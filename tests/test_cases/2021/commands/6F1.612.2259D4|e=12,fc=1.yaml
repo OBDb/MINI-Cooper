@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     COOPER_IAT_PRE_THROTTLE: 2.50781
   response: 612F1056259D42DEB
+- expected_values:
+    COOPER_IAT_PRE_THROTTLE: 9.70312
+  response: 612F1056259D42F1E

@@ -18,3 +18,12 @@ test_cases:
 - expected_values:
     COOPER_4650: 9
   response: 612F1046246504C
+- expected_values:
+    COOPER_4650: 16.5
+  response: 612F10462465056
+- expected_values:
+    COOPER_4650: 19.5
+  response: 612F1046246505A
+- expected_values:
+    COOPER_4650: 21
+  response: 612F1046246505C

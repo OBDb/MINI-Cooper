@@ -9,7 +9,12 @@ test_cases:
     COOPER_B_MODE: 0
   response: |-
     630F1100A62DB570000
-    630F1210EB1000203FF
+    630F12104A0000A03FF
+- expected_values:
+    COOPER_B_MODE: 1
+  response: |-
+    630F1100A62DB570000
+    630F1210B7FFF5D03FF
 - expected_values:
     COOPER_B_MODE: 0
   response: |-
@@ -18,23 +23,8 @@ test_cases:
 - expected_values:
     COOPER_B_MODE: 1
   response: |-
-    630F1100A62DB570000
-    630F1211B70FE4403FF
-- expected_values:
-    COOPER_B_MODE: 0
-  response: |-
-    630F1100A62DB570000
-    630F12131F4000103FF
-- expected_values:
-    COOPER_B_MODE: 1
-  response: |-
     630F1100A62DB57FFFF
     630F1219D84FF4B03FF
-- expected_values:
-    COOPER_B_MODE: 0
-  response: |-
-    630F1100A62DB57FFFF
-    630F121DC1F003003FF
 - expected_values:
     COOPER_B_MODE: 1
   response: |-

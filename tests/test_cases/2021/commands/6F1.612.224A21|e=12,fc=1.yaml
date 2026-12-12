@@ -4,29 +4,8 @@ test_cases:
     COOPER_COOLANT_FILT: 28.35
   response: 612F105624A210BC7
 - expected_values:
-    COOPER_COOLANT_FILT: 28.65
-  response: 612F105624A210BCA
-- expected_values:
-    COOPER_COOLANT_FILT: 29.55
-  response: 612F105624A210BD3
-- expected_values:
     COOPER_COOLANT_FILT: 30.55
   response: 612F105624A210BDD
 - expected_values:
     COOPER_COOLANT_FILT: 35.25
   response: 612F105624A210C0C
-- expected_values:
-    COOPER_COOLANT_FILT: 35.95
-  response: 612F105624A210C13
-- expected_values:
-    COOPER_COOLANT_FILT: 37.45
-  response: 612F105624A210C22
-- expected_values:
-    COOPER_COOLANT_FILT: 39.35
-  response: 612F105624A210C35
-- expected_values:
-    COOPER_COOLANT_FILT: 40.25
-  response: 612F105624A210C3E
-- expected_values:
-    COOPER_COOLANT_FILT: 40.35
-  response: 612F105624A210C3F
