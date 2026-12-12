@@ -1,0 +1,14 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_PEDAL_POS: 0
+  response: 612F10562480B0000
+- expected_values:
+    COOPER_PEDAL_POS: 4.29688
+  response: 612F10562480B0160
+- expected_values:
+    COOPER_PEDAL_POS: 8.93555
+  response: 612F10562480B02DC
+- expected_values:
+    COOPER_PEDAL_POS: 25.15869
+  response: 612F10562480B080D

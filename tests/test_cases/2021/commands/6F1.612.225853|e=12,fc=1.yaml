@@ -1,0 +1,14 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_IBS_VOLTAGE: 12.231
+  response: 612F1056258532FC7
+- expected_values:
+    COOPER_IBS_VOLTAGE: 12.299
+  response: 612F105625853300B
+- expected_values:
+    COOPER_IBS_VOLTAGE: 14.576
+  response: 612F10562585338F0
+- expected_values:
+    COOPER_IBS_VOLTAGE: 14.617
+  response: 612F1056258533919

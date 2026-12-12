@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258DB|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_MISFIRE_CNT_TOTAL: 0
+  response: 612F1056258DB0000
+- expected_values:
+    COOPER_MISFIRE_CNT_TOTAL: 1
+  response: 612F1056258DB0001
+- expected_values:
+    COOPER_MISFIRE_CNT_TOTAL: 2
+  response: 612F1056258DB0002
+- expected_values:
+    COOPER_MISFIRE_CNT_TOTAL: 3
+  response: 612F1056258DB0003
+- expected_values:
+    COOPER_MISFIRE_CNT_TOTAL: 4
+  response: 612F1056258DB0004

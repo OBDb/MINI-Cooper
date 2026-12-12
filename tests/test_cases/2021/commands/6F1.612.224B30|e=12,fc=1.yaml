@@ -1,0 +1,8 @@
+command_id: 6F1.612.224B30|e=12,fc=1
+test_cases:
+- expected_values:
+    COOPER_MISFIRE_CNT_4B30: 0
+  response: 612F105624B300000
+- expected_values:
+    COOPER_MISFIRE_CNT_4B30: 1
+  response: 612F105624B300001
