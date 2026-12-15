@@ -1,11 +1,11 @@
 command_id: 6F1.612.224436|e=12,fc=1
 test_cases:
 - expected_values:
-    COOPER_4436: 1685
+    COOPER_4436: 168.5
   response: 612F1056244360695
 - expected_values:
-    COOPER_4436: 2528
+    COOPER_4436: 252.8
   response: 612F10562443609E0
 - expected_values:
-    COOPER_4436: 2570
+    COOPER_4436: 257
   response: 612F1056244360A0A
