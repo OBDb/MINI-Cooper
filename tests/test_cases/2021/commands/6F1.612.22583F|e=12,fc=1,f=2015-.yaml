@@ -1,0 +1,32 @@
+command_id: 6F1.612.22583F|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 0.39216
+  response: 612F10462583F01
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 3.13725
+  response: 612F10462583F08
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 3.92157
+  response: 612F10462583F0A
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 4.31373
+  response: 612F10462583F0B
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 4.70588
+  response: 612F10462583F0C
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 5.4902
+  response: 612F10462583F0E
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 9.01961
+  response: 612F10462583F17
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 9.41176
+  response: 612F10462583F18
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 11.37255
+  response: 612F10462583F1D
+- expected_values:
+    COOPER_TGT_THROTTLE_VLV_ANG_REL: 12.54902
+  response: 612F10462583F20

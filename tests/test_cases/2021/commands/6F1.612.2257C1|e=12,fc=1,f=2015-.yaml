@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257C1|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_BOOST_P_SENS: 161.1125
+  response: 612F1056257C13259
+- expected_values:
+    COOPER_BOOST_P_SENS: 163.0875
+  response: 612F1056257C132F7
+- expected_values:
+    COOPER_BOOST_P_SENS: 163.225
+  response: 612F1056257C13302

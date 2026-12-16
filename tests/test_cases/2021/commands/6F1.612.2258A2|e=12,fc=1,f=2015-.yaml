@@ -1,0 +1,14 @@
+command_id: 6F1.612.2258A2|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ACT_VVT_ECCENTRIC: 18.7
+  response: 612F1056258A200BB
+- expected_values:
+    COOPER_ACT_VVT_ECCENTRIC: 25.3
+  response: 612F1056258A200FD
+- expected_values:
+    COOPER_ACT_VVT_ECCENTRIC: 26.6
+  response: 612F1056258A2010A
+- expected_values:
+    COOPER_ACT_VVT_ECCENTRIC: 253.6
+  response: 612F1056258A209E8

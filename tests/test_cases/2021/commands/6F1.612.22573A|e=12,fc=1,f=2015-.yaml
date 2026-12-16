@@ -1,0 +1,17 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_INT_MANIFOLD_P: 0
+  response: 612F10562573A0000
+- expected_values:
+    COOPER_TGT_INT_MANIFOLD_P: 0.02344
+  response: 612F10562573A0006
+- expected_values:
+    COOPER_TGT_INT_MANIFOLD_P: 4.64844
+  response: 612F10562573A04A6
+- expected_values:
+    COOPER_TGT_INT_MANIFOLD_P: 7.13672
+  response: 612F10562573A0723
+- expected_values:
+    COOPER_TGT_INT_MANIFOLD_P: 8.98438
+  response: 612F10562573A08FC

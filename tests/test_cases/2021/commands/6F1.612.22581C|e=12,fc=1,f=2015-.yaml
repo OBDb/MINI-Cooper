@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581C|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_EXH_VLV_CLOSING_ANG: 0
+  response: 612F10562581C0000
+- expected_values:
+    COOPER_EXH_VLV_CLOSING_ANG: 3.84375
+  response: 612F10562581C01EC
+- expected_values:
+    COOPER_EXH_VLV_CLOSING_ANG: 19.67188
+  response: 612F10562581C09D6

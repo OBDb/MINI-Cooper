@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258E7|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_FILTERED_SPARK_3: 1.692
+  response: 612F1056258E7069C
+- expected_values:
+    COOPER_FILTERED_SPARK_3: 3.049
+  response: 612F1056258E70BE9
+- expected_values:
+    COOPER_FILTERED_SPARK_3: 3.367
+  response: 612F1056258E70D27

@@ -1,0 +1,14 @@
+command_id: 6F1.612.22589E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_ECCENTRIC_ANG: 23.9
+  response: 612F10562589E00EF
+- expected_values:
+    COOPER_TGT_ECCENTRIC_ANG: 25.5
+  response: 612F10562589E00FF
+- expected_values:
+    COOPER_TGT_ECCENTRIC_ANG: 27
+  response: 612F10562589E010E
+- expected_values:
+    COOPER_TGT_ECCENTRIC_ANG: 254
+  response: 612F10562589E09EC

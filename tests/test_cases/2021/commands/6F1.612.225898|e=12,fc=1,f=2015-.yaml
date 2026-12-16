@@ -1,0 +1,17 @@
+command_id: 6F1.612.225898|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_MACHINE_TGT_V: 10.6
+  response: 612F1056258982968
+- expected_values:
+    COOPER_MACHINE_TGT_V: 11.8
+  response: 612F1056258982E18
+- expected_values:
+    COOPER_MACHINE_TGT_V: 12.1
+  response: 612F1056258982F44
+- expected_values:
+    COOPER_MACHINE_TGT_V: 14.8
+  response: 612F10562589839D0
+- expected_values:
+    COOPER_MACHINE_TGT_V: 14.9
+  response: 612F1056258983A34

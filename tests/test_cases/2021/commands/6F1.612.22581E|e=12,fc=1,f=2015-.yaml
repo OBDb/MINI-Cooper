@@ -1,0 +1,23 @@
+command_id: 6F1.612.22581E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 12.75
+  response: 612F10462581E51
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 13.5
+  response: 612F10462581E52
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 14.25
+  response: 612F10462581E53
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 15
+  response: 612F10462581E54
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 15.75
+  response: 612F10462581E55
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 16.5
+  response: 612F10462581E56
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 17.25
+  response: 612F10462581E57

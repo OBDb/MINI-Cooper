@@ -1,0 +1,11 @@
+command_id: 6F1.612.225717|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ACT_TRANS_INPUT_TQ: 0
+  response: 612F1056257170000
+- expected_values:
+    COOPER_ACT_TRANS_INPUT_TQ: -24.5
+  response: 612F105625717FF0B
+- expected_values:
+    COOPER_ACT_TRANS_INPUT_TQ: -0.3
+  response: 612F105625717FFFD

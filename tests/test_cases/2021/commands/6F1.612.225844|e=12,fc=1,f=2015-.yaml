@@ -1,0 +1,20 @@
+command_id: 6F1.612.225844|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_CHIP_T_MACHINE: 22
+  response: 612F10562584400DC
+- expected_values:
+    COOPER_CHIP_T_MACHINE: 26
+  response: 612F1056258440104
+- expected_values:
+    COOPER_CHIP_T_MACHINE: 30
+  response: 612F105625844012C
+- expected_values:
+    COOPER_CHIP_T_MACHINE: 34
+  response: 612F1056258440154
+- expected_values:
+    COOPER_CHIP_T_MACHINE: 38
+  response: 612F105625844017C
+- expected_values:
+    COOPER_CHIP_T_MACHINE: 42
+  response: 612F10562584401A4

@@ -1,0 +1,11 @@
+command_id: 6F1.612.225916|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_REL_ST_CHG_LOW_V_BAT: 68.5
+  response: 612F10462591689
+- expected_values:
+    COOPER_REL_ST_CHG_LOW_V_BAT: 69
+  response: 612F1046259168A
+- expected_values:
+    COOPER_REL_ST_CHG_LOW_V_BAT: 69.5
+  response: 612F1046259168B

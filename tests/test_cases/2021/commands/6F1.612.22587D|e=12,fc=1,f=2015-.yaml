@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_STAT_ZERO_GEAR: 0
+  response: 612F10462587D00

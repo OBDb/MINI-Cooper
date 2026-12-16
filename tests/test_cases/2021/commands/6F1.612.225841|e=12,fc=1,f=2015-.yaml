@@ -1,0 +1,11 @@
+command_id: 6F1.612.225841|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_T_CTRL_UNIT: 0
+  response: 612F10562584100CE
+- expected_values:
+    COOPER_T_CTRL_UNIT: 0
+  response: 612F10562584100FE
+- expected_values:
+    COOPER_T_CTRL_UNIT: 0.01953
+  response: 612F1056258410102

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TIME_SINCE_ENG: 0
+  response: 612F10562588B0000
+- expected_values:
+    COOPER_TIME_SINCE_ENG: 179.16
+  response: 612F10562588B45FC
+- expected_values:
+    COOPER_TIME_SINCE_ENG: 312.82
+  response: 612F10562588B7A32

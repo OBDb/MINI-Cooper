@@ -1,0 +1,11 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_BATSENS_BAT_POWER: -23.46
+  response: 612F105625852227B
+- expected_values:
+    COOPER_BATSENS_BAT_POWER: -6.18
+  response: 612F10562585225DB
+- expected_values:
+    COOPER_BATSENS_BAT_POWER: 20.16
+  response: 612F1056258522B00

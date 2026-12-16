@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258A6|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_REL_ECCENTRIC_ANG: -231.1
+  response: 612F1056258A6F6F9
+- expected_values:
+    COOPER_REL_ECCENTRIC_ANG: -229.4
+  response: 612F1056258A6F70A
+- expected_values:
+    COOPER_REL_ECCENTRIC_ANG: -0.8
+  response: 612F1056258A6FFF8

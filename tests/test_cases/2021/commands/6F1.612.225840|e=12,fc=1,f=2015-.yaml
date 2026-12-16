@@ -1,0 +1,5 @@
+command_id: 6F1.612.225840|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_THROTTLE_ANG: 1.44806
+  response: 612F10562584003B5

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224206|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_MASS_FLOW_THROUGH_1: 0
+  response: 612F1056242060000
+- expected_values:
+    COOPER_MASS_FLOW_THROUGH_1: 38.78125
+  response: 612F10562420604D9
+- expected_values:
+    COOPER_MASS_FLOW_THROUGH_1: 42.09375
+  response: 612F1056242060543

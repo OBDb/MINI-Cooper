@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ENG_T_REFERENCE: -39.75
+  response: 612F10562587E0B75
+- expected_values:
+    COOPER_ENG_T_REFERENCE: -39.75
+  response: 612F10562587E0BFC
+- expected_values:
+    COOPER_ENG_T_REFERENCE: -39
+  response: 612F10562587E0C0B

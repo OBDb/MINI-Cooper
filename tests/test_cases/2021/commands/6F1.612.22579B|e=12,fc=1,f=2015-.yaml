@@ -1,0 +1,14 @@
+command_id: 6F1.612.22579B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_T_PF_BANK_1: 54.96
+  response: 612F10562579B0CD1
+- expected_values:
+    COOPER_T_PF_BANK_1: 366.66
+  response: 612F10562579B18FE
+- expected_values:
+    COOPER_T_PF_BANK_1: 369.96
+  response: 612F10562579B191F
+- expected_values:
+    COOPER_T_PF_BANK_1: 397.36
+  response: 612F10562579B1A31

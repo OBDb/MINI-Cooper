@@ -1,0 +1,8 @@
+command_id: 6F1.612.224310|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_ECT: 95
+  response: 612F105624310251C
+- expected_values:
+    COOPER_TGT_ECT: 110
+  response: 612F1056243102AF8

@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_MEDIUM_V_RAIL_P_SENS: 3.81958
+  response: 612F1056259E830E4
+- expected_values:
+    COOPER_MEDIUM_V_RAIL_P_SENS: 3.8208
+  response: 612F1056259E830E8
+- expected_values:
+    COOPER_MEDIUM_V_RAIL_P_SENS: 3.98438
+  response: 612F1056259E83300

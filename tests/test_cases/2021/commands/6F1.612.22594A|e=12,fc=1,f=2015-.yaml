@@ -1,0 +1,8 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_FUEL_TANK_LEVEL: 23
+  response: 612F10462594A2E
+- expected_values:
+    COOPER_FUEL_TANK_LEVEL: 37.5
+  response: 612F10462594A4B

@@ -1,0 +1,8 @@
+command_id: 6F1.612.2255A7|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_STAT_WAKE_UP_15: 0
+  response: 612F1046255A700
+- expected_values:
+    COOPER_STAT_WAKE_UP_15: 1
+  response: 612F1046255A701

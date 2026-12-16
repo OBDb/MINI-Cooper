@@ -1,0 +1,37 @@
+command_id: 6F1.612.224A3A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F1214382FFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F1214E96FFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F1215017FFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F121591FFFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F1215E30FFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F121885CFFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0.00488
+  response: |-
+    612F11007624A3A0001
+    612F1213383FFFFFFFF

@@ -1,0 +1,29 @@
+command_id: 6F1.612.2258AC|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 12.5
+  response: 612F1056258AC04E2
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 12.52
+  response: 612F1056258AC04E4
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 12.7
+  response: 612F1056258AC04F6
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 13
+  response: 612F1056258AC0514
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 13.9
+  response: 612F1056258AC056E
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 14.2
+  response: 612F1056258AC058C
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 14.6
+  response: 612F1056258AC05B4
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 14.7
+  response: 612F1056258AC05BE
+- expected_values:
+    COOPER_TERMINAL_V_ELEC: 14.8
+  response: 612F1056258AC05C8

@@ -1,0 +1,11 @@
+command_id: 6F1.612.224810|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ROAD_BANK_ANG: -3.05
+  response: 612F10562481004C3
+- expected_values:
+    COOPER_ROAD_BANK_ANG: -0.05
+  response: 612F10562481004FF
+- expected_values:
+    COOPER_ROAD_BANK_ANG: 0
+  response: 612F1056248100500

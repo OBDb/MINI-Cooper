@@ -1,0 +1,11 @@
+command_id: 6F1.612.225849|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_LAMBDA_PROBE_V: -0.93164
+  response: 612F105625849000E
+- expected_values:
+    COOPER_LAMBDA_PROBE_V: -0.14551
+  response: 612F10562584900AF
+- expected_values:
+    COOPER_LAMBDA_PROBE_V: 0.48438
+  response: 612F1056258490130

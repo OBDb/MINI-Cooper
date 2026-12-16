@@ -1,0 +1,11 @@
+command_id: 6F1.612.22592A|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_RPM_HIRES: 0
+  response: 612F10562592A0000
+- expected_values:
+    COOPER_RPM_HIRES: 879
+  response: 612F10562592A06DE
+- expected_values:
+    COOPER_RPM_HIRES: 1768.5
+  response: 612F10562592A0DD1
