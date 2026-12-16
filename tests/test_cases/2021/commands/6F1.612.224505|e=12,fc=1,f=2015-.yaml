@@ -1,14 +1,14 @@
 command_id: 6F1.612.224505|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_TGT_ANG_INT_CAM_TIM: -56.90625
-  response: 612F105624505E38C
+    COOPER_TGT_ANG_INT_CAM_TIM: -63.30469
+  response: 612F105624505E059
+- expected_values:
+    COOPER_TGT_ANG_INT_CAM_TIM: -61.70312
+  response: 612F105624505E126
 - expected_values:
     COOPER_TGT_ANG_INT_CAM_TIM: -56.10156
   response: 612F105624505E3F3
-- expected_values:
-    COOPER_TGT_ANG_INT_CAM_TIM: -33.70312
-  response: 612F105624505EF26
 - expected_values:
     COOPER_TGT_ANG_INT_CAM_TIM: -0.10156
   response: 612F105624505FFF3

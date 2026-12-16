@@ -4,8 +4,8 @@ test_cases:
     COOPER_GEN_SPD: 0
   response: 612F1056257B50000
 - expected_values:
-    COOPER_GEN_SPD: 5349
-  response: 612F1056257B514E5
+    COOPER_GEN_SPD: 3069
+  response: 612F1056257B50BFD
 - expected_values:
     COOPER_GEN_SPD: 6251
   response: 612F1056257B5186B

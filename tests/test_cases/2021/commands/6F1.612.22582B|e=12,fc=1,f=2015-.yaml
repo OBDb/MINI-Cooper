@@ -4,11 +4,20 @@ test_cases:
     COOPER_TQ_CONS_CONV_VIA_CAN: 0
   response: 612F10562582B0000
 - expected_values:
+    COOPER_TQ_CONS_CONV_VIA_CAN: 0.16327
+  response: 612F10562582B006B
+- expected_values:
     COOPER_TQ_CONS_CONV_VIA_CAN: 0.40894
   response: 612F10562582B010C
 - expected_values:
+    COOPER_TQ_CONS_CONV_VIA_CAN: 0.5722
+  response: 612F10562582B0177
+- expected_values:
     COOPER_TQ_CONS_CONV_VIA_CAN: 1.474
   response: 612F10562582B03C6
+- expected_values:
+    COOPER_TQ_CONS_CONV_VIA_CAN: 1.88446
+  response: 612F10562582B04D3
 - expected_values:
     COOPER_TQ_CONS_CONV_VIA_CAN: 3.93372
   response: 612F10562582B0A12

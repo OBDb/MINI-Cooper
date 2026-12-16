@@ -4,8 +4,8 @@ test_cases:
     COOPER_VEH_LATERAL_ACCEL: 0
   response: 612F1056248120000
 - expected_values:
+    COOPER_VEH_LATERAL_ACCEL: -0.42656
+  response: 612F105624812FEEF
+- expected_values:
     COOPER_VEH_LATERAL_ACCEL: -0.28438
   response: 612F105624812FF4A
-- expected_values:
-    COOPER_VEH_LATERAL_ACCEL: -0.04688
-  response: 612F105624812FFE2

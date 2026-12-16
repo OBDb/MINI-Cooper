@@ -13,8 +13,17 @@ test_cases:
     COOPER_CURRENT_BRAKE_P: 0.3
   response: 612F1046258B703
 - expected_values:
+    COOPER_CURRENT_BRAKE_P: 0.5
+  response: 612F1046258B705
+- expected_values:
     COOPER_CURRENT_BRAKE_P: 0.6
   response: 612F1046258B706
 - expected_values:
+    COOPER_CURRENT_BRAKE_P: 0.7
+  response: 612F1046258B707
+- expected_values:
     COOPER_CURRENT_BRAKE_P: 0.9
   response: 612F1046258B709
+- expected_values:
+    COOPER_CURRENT_BRAKE_P: 1.5
+  response: 612F1046258B70F

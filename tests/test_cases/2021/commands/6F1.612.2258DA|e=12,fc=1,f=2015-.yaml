@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     COOPER_COORDINATED_TQ: 19.52057
   response: 612F1056258DA31F9
+- expected_values:
+    COOPER_COORDINATED_TQ: 29.30603
+  response: 612F1056258DA4B06

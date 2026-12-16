@@ -7,8 +7,14 @@ test_cases:
     COOPER_MIN_FROZEN_SUP_V: 12.3
   response: 612F1046259097B
 - expected_values:
+    COOPER_MIN_FROZEN_SUP_V: 12.5
+  response: 612F1046259097D
+- expected_values:
     COOPER_MIN_FROZEN_SUP_V: 12.6
   response: 612F1046259097E
+- expected_values:
+    COOPER_MIN_FROZEN_SUP_V: 13.6
+  response: 612F10462590988
 - expected_values:
     COOPER_MIN_FROZEN_SUP_V: 14.2
   response: 612F1046259098E

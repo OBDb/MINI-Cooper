@@ -4,5 +4,8 @@ test_cases:
     COOPER_RAW_POS_HI_MECH_STOP: 21.49902
   response: 612F10562576A55FF
 - expected_values:
+    COOPER_RAW_POS_HI_MECH_STOP: 21.50098
+  response: 612F10562576A5601
+- expected_values:
     COOPER_RAW_POS_HI_MECH_STOP: 21.50195
   response: 612F10562576A5602

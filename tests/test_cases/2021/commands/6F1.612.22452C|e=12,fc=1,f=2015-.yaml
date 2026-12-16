@@ -1,8 +1,8 @@
 command_id: 6F1.612.22452C|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_ACT_EXH_SPREAD: 78.9
-  response: 612F10562452C0315
+    COOPER_ACT_EXH_SPREAD: 77.7
+  response: 612F10562452C0309
 - expected_values:
     COOPER_ACT_EXH_SPREAD: 102.2
   response: 612F10562452C03FE

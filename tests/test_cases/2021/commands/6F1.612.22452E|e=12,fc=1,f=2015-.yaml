@@ -1,11 +1,11 @@
 command_id: 6F1.612.22452E|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_ACT_INT_SPREAD: 65.7
-  response: 612F10562452E0291
+    COOPER_ACT_INT_SPREAD: 58.9
+  response: 612F10562452E024D
 - expected_values:
-    COOPER_ACT_INT_SPREAD: 98.2
-  response: 612F10562452E03D6
+    COOPER_ACT_INT_SPREAD: 75.6
+  response: 612F10562452E02F4
 - expected_values:
     COOPER_ACT_INT_SPREAD: 102.9
   response: 612F10562452E0405

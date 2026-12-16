@@ -1,8 +1,14 @@
 command_id: 6F1.612.22587B|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_VARIABLE_VLV_TIM_MOTOR: 1.22681
-  response: 612F10562587B00C9
+    COOPER_VARIABLE_VLV_TIM_MOTOR: 0.30518
+  response: 612F10562587B0032
+- expected_values:
+    COOPER_VARIABLE_VLV_TIM_MOTOR: 1.53198
+  response: 612F10562587B00FB
 - expected_values:
     COOPER_VARIABLE_VLV_TIM_MOTOR: -3.07617
   response: 612F10562587BFE08
+- expected_values:
+    COOPER_VARIABLE_VLV_TIM_MOTOR: -0.61646
+  response: 612F10562587BFF9B

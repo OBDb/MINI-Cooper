@@ -4,5 +4,5 @@ test_cases:
     COOPER_TGT_IGN_ANG_TQ: 0
   response: 612F1046259FD00
 - expected_values:
-    COOPER_TGT_IGN_ANG_TQ: -6
-  response: 612F1046259FDF8
+    COOPER_TGT_IGN_ANG_TQ: -3.75
+  response: 612F1046259FDFB

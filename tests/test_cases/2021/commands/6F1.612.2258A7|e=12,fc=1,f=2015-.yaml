@@ -1,5 +1,8 @@
 command_id: 6F1.612.2258A7|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
+    COOPER_SHUTDOWN_TIME_REL: 218
+  response: 612F1056258A700DA
+- expected_values:
     COOPER_SHUTDOWN_TIME_REL: 1418
   response: 612F1056258A7058A

@@ -10,6 +10,9 @@ test_cases:
     COOPER_TGT_INT_MANIFOLD_P: 4.64844
   response: 612F10562573A04A6
 - expected_values:
+    COOPER_TGT_INT_MANIFOLD_P: 7
+  response: 612F10562573A0700
+- expected_values:
     COOPER_TGT_INT_MANIFOLD_P: 7.13672
   response: 612F10562573A0723
 - expected_values:

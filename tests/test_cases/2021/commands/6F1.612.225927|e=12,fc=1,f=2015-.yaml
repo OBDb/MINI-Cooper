@@ -4,20 +4,5 @@ test_cases:
     COOPER_ELEC_WASTEGATE_POS: 0
   response: 612F10462592700
 - expected_values:
-    COOPER_ELEC_WASTEGATE_POS: 1.17188
-  response: 612F10462592703
-- expected_values:
-    COOPER_ELEC_WASTEGATE_POS: 1.5625
-  response: 612F10462592704
-- expected_values:
-    COOPER_ELEC_WASTEGATE_POS: 4.6875
-  response: 612F1046259270C
-- expected_values:
-    COOPER_ELEC_WASTEGATE_POS: 5.85938
-  response: 612F1046259270F
-- expected_values:
-    COOPER_ELEC_WASTEGATE_POS: 17.96875
-  response: 612F1046259272E
-- expected_values:
     COOPER_ELEC_WASTEGATE_POS: 24.60938
   response: 612F1046259273F

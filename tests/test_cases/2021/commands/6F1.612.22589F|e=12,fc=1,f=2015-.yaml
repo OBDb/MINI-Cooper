@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COOPER_BAT_T: 12
   response: 612F10462589F50
+- expected_values:
+    COOPER_BAT_T: 15
+  response: 612F10462589F54

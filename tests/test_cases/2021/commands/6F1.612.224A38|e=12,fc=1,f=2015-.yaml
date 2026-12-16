@@ -4,7 +4,7 @@ test_cases:
     COOPER_NORM_KNOCK_CTRL_2: 0
   response: |-
     612F11007624A380000
-    612F121753BFFFFFFFF
+    612F1216277FFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_2: 0
   response: |-
@@ -14,12 +14,12 @@ test_cases:
     COOPER_NORM_KNOCK_CTRL_2: 0
   response: |-
     612F11007624A380000
-    612F1217EA4FFFFFFFF
+    612F1218F5DFFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_2: 0
   response: |-
     612F11007624A380000
-    612F121827EFFFFFFFF
+    612F121970FFFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_2: 0
   response: |-

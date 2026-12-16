@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     COOPER_IAT_LINEAR_CONVERTED: 17.25
   response: 612F10462581E57
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 18
+  response: 612F10462581E58
+- expected_values:
+    COOPER_IAT_LINEAR_CONVERTED: 18.75
+  response: 612F10462581E59

@@ -1,6 +1,9 @@
 command_id: 6F1.612.2258DE|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
+    COOPER_V_P_SENS_BEFORE: 1.0791
+  response: 612F1056258DE00DD
+- expected_values:
     COOPER_V_P_SENS_BEFORE: 1.08398
   response: 612F1056258DE00DE
 - expected_values:
@@ -13,5 +16,11 @@ test_cases:
     COOPER_V_P_SENS_BEFORE: 1.09863
   response: 612F1056258DE00E1
 - expected_values:
+    COOPER_V_P_SENS_BEFORE: 1.10352
+  response: 612F1056258DE00E2
+- expected_values:
     COOPER_V_P_SENS_BEFORE: 1.11328
   response: 612F1056258DE00E4
+- expected_values:
+    COOPER_V_P_SENS_BEFORE: 1.13281
+  response: 612F1056258DE00E8

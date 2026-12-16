@@ -1,29 +1,8 @@
 command_id: 6F1.612.225834|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_AMBIENT_P_SENS: 100.5625
-  response: 612F1056258346490
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.69922
-  response: 612F10562583464B3
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.73828
-  response: 612F10562583464BD
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.75781
-  response: 612F10562583464C2
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.77734
-  response: 612F10562583464C7
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.79688
-  response: 612F10562583464CC
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.81641
-  response: 612F10562583464D1
-- expected_values:
-    COOPER_AMBIENT_P_SENS: 100.83594
-  response: 612F10562583464D6
+    COOPER_AMBIENT_P_SENS: 100.34766
+  response: 612F1056258346459
 - expected_values:
     COOPER_AMBIENT_P_SENS: 100.85547
   response: 612F10562583464DB

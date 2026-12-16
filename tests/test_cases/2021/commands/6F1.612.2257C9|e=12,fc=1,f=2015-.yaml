@@ -4,8 +4,8 @@ test_cases:
     COOPER_RAW_V_GPF_P_SENS_ADC: 933.2
   response: 612F1056257C9123A
 - expected_values:
-    COOPER_RAW_V_GPF_P_SENS_ADC: 982.2
-  response: 612F1056257C9132F
+    COOPER_RAW_V_GPF_P_SENS_ADC: 977.4
+  response: 612F1056257C91317
 - expected_values:
     COOPER_RAW_V_GPF_P_SENS_ADC: 1075
   response: 612F1056257C914FF

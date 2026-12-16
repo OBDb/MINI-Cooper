@@ -4,12 +4,12 @@ test_cases:
     COOPER_KNOCK_V_CYL_2: 0
   response: |-
     612F110076258850000
-    612F121756EFFFFFFFF
+    612F1216277FFFFFFFF
 - expected_values:
     COOPER_KNOCK_V_CYL_2: 0
   response: |-
     612F110076258850000
-    612F1217AA1FFFFFFFF
+    612F1217FC2FFFFFFFF
 - expected_values:
     COOPER_KNOCK_V_CYL_2: 0
   response: |-
@@ -19,7 +19,7 @@ test_cases:
     COOPER_KNOCK_V_CYL_2: 0
   response: |-
     612F110076258850000
-    612F1218FA5FFFFFFFF
+    612F1218D30FFFFFFFF
 - expected_values:
     COOPER_KNOCK_V_CYL_2: 0
   response: |-
@@ -29,7 +29,7 @@ test_cases:
     COOPER_KNOCK_V_CYL_2: 0
   response: |-
     612F110076258850000
-    612F121F958FFFFFFFF
+    612F121F39AFFFFFFFF
 - expected_values:
     COOPER_KNOCK_V_CYL_2: 7.6295109483482109e-05
   response: |-

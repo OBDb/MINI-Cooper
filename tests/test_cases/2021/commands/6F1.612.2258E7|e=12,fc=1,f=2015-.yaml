@@ -4,8 +4,11 @@ test_cases:
     COOPER_FILTERED_SPARK_3: 1.692
   response: 612F1056258E7069C
 - expected_values:
+    COOPER_FILTERED_SPARK_3: 2.567
+  response: 612F1056258E70A07
+- expected_values:
     COOPER_FILTERED_SPARK_3: 3.049
   response: 612F1056258E70BE9
 - expected_values:
-    COOPER_FILTERED_SPARK_3: 3.367
-  response: 612F1056258E70D27
+    COOPER_FILTERED_SPARK_3: 3.667
+  response: 612F1056258E70E53

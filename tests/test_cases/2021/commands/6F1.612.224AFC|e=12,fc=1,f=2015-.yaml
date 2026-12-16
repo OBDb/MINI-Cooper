@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     COOPER_AAT_20_29_DEGREES: 86.88965
   response: 612F105624AFCDE70
+- expected_values:
+    COOPER_AAT_20_29_DEGREES: 86.89117
+  response: 612F105624AFCDE71

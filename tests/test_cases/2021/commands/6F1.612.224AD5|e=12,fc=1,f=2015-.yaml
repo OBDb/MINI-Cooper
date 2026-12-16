@@ -4,5 +4,5 @@ test_cases:
     COOPER_FUEL_T: 13.5
   response: 612F104624AD552
 - expected_values:
-    COOPER_FUEL_T: 48.75
-  response: 612F104624AD581
+    COOPER_FUEL_T: 49.5
+  response: 612F104624AD582

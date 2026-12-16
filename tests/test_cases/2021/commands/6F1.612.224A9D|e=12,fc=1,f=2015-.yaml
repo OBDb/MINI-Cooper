@@ -1,5 +1,8 @@
 command_id: 6F1.612.224A9D|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
+    COOPER_MULTIPLICATIVE: 0.92434
+  response: 612F105624A9D7650
+- expected_values:
     COOPER_MULTIPLICATIVE: 0.94357
   response: 612F105624A9D78C6
