@@ -4,5 +4,8 @@ test_cases:
     COOPER_VSS_AXLE_OR_CENTER: 0
   response: 612F1056259EB0000
 - expected_values:
+    COOPER_VSS_AXLE_OR_CENTER: 7.96875
+  response: 612F1056259EB03FC
+- expected_values:
     COOPER_VSS_AXLE_OR_CENTER: 49.78125
   response: 612F1056259EB18E4

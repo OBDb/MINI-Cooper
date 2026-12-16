@@ -5,7 +5,13 @@ test_cases:
   response: 612F1056258D30000
 - expected_values:
     COOPER_ACT_DAMPER_DEGREES: 0
+  response: 612F1056258D30003
+- expected_values:
+    COOPER_ACT_DAMPER_DEGREES: 0
   response: 612F1056258D3001D
+- expected_values:
+    COOPER_ACT_DAMPER_DEGREES: 0
+  response: 612F1056258D30041
 - expected_values:
     COOPER_ACT_DAMPER_DEGREES: 0
   response: 612F1056258D300B3

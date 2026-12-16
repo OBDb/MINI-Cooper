@@ -8,4 +8,4 @@ test_cases:
   response: 612F10562594C0BFD
 - expected_values:
     COOPER_FUEL_T_SENS_MODEL_OR: -39
-  response: 612F10562594C0C13
+  response: 612F10562594C0C0C

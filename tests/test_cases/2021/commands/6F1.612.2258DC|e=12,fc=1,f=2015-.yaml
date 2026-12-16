@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COOPER_EMISSIONS_RELATED_0_1000: 994
   response: 612F1056258DC03E2
+- expected_values:
+    COOPER_EMISSIONS_RELATED_0_1000: 1203
+  response: 612F1056258DC04B3

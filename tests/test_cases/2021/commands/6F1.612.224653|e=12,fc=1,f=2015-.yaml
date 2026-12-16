@@ -4,8 +4,11 @@ test_cases:
     COOPER_SENS_V_ELEC: 2.04956
   response: 612F105624653068F
 - expected_values:
+    COOPER_SENS_V_ELEC: 3.17261
+  response: 612F1056246530A27
+- expected_values:
     COOPER_SENS_V_ELEC: 3.4082
   response: 612F1056246530AE8
 - expected_values:
-    COOPER_SENS_V_ELEC: 3.82935
-  response: 612F1056246530C41
+    COOPER_SENS_V_ELEC: 3.82324
+  response: 612F1056246530C3C

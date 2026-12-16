@@ -1,6 +1,9 @@
 command_id: 6F1.612.22576B|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
+    COOPER_RAW_POS_LO_MECH_STOP: 1.14062
+  response: 612F10562576B0490
+- expected_values:
     COOPER_RAW_POS_LO_MECH_STOP: 1.14844
   response: 612F10562576B0498
 - expected_values:

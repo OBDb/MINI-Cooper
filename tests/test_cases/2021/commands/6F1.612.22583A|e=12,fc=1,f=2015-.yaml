@@ -18,3 +18,15 @@ test_cases:
 - expected_values:
     COOPER_IAT_START: 17.25
   response: 612F10462583A57
+- expected_values:
+    COOPER_IAT_START: 18
+  response: 612F10462583A58
+- expected_values:
+    COOPER_IAT_START: 18.75
+  response: 612F10462583A59
+- expected_values:
+    COOPER_IAT_START: 19.5
+  response: 612F10462583A5A
+- expected_values:
+    COOPER_IAT_START: 21
+  response: 612F10462583A5C

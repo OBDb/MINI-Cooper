@@ -4,8 +4,8 @@ test_cases:
     COOPER_DIST_STARTING: 35.54
   response: 612F10562460E845D
 - expected_values:
-    COOPER_DIST_STARTING: 36.172
-  response: 612F10562460E84FB
+    COOPER_DIST_STARTING: 36.18
+  response: 612F10562460E84FD
 - expected_values:
     COOPER_DIST_STARTING: 36.196
   response: 612F10562460E8501

@@ -4,8 +4,8 @@ test_cases:
     COOPER_TGT_ANG_INT_CAM: 0
   response: 612F10562581B0000
 - expected_values:
-    COOPER_TGT_ANG_INT_CAM: -28.05469
-  response: 612F10562581BF1F9
+    COOPER_TGT_ANG_INT_CAM: -32.05469
+  response: 612F10562581BEFF9
 - expected_values:
     COOPER_TGT_ANG_INT_CAM: -1.65625
   response: 612F10562581BFF2C

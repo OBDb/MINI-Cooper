@@ -1,8 +1,8 @@
 command_id: 6F1.612.2258E8|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_FILTERED_SPARK_4: 1.911
-  response: 612F1056258E80777
+    COOPER_FILTERED_SPARK_4: 1.873
+  response: 612F1056258E80751
 - expected_values:
     COOPER_FILTERED_SPARK_4: 2.306
   response: 612F1056258E80902

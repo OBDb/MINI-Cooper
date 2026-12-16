@@ -4,8 +4,11 @@ test_cases:
     COOPER_BATSENS_BAT_POWER: -23.46
   response: 612F105625852227B
 - expected_values:
-    COOPER_BATSENS_BAT_POWER: -6.18
-  response: 612F10562585225DB
+    COOPER_BATSENS_BAT_POWER: -15.86
+  response: 612F10562585223F7
 - expected_values:
     COOPER_BATSENS_BAT_POWER: 20.16
   response: 612F1056258522B00
+- expected_values:
+    COOPER_BATSENS_BAT_POWER: 34.34
+  response: 612F1056258522DC5

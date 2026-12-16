@@ -2,22 +2,10 @@ command_id: 6F1.612.2258D1|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
     COOPER_ENG_T_SWITCHED_OFF: -39
-  response: 612F1056258D10CB0
-- expected_values:
-    COOPER_ENG_T_SWITCHED_OFF: -39
-  response: 612F1056258D10CE3
-- expected_values:
-    COOPER_ENG_T_SWITCHED_OFF: -39
-  response: 612F1056258D10CEF
+  response: 612F1056258D10C4A
 - expected_values:
     COOPER_ENG_T_SWITCHED_OFF: -39
   response: 612F1056258D10CF3
 - expected_values:
     COOPER_ENG_T_SWITCHED_OFF: -38.25
   response: 612F1056258D10D1D
-- expected_values:
-    COOPER_ENG_T_SWITCHED_OFF: -38.25
-  response: 612F1056258D10D20
-- expected_values:
-    COOPER_ENG_T_SWITCHED_OFF: -38.25
-  response: 612F1056258D10DB3

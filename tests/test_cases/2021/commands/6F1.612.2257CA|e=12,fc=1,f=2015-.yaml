@@ -1,8 +1,8 @@
 command_id: 6F1.612.2257CA|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_INT_MANIFOLD_P_P: 90.85156
-  response: 612F1056257CA5ADA
+    COOPER_INT_MANIFOLD_P_P: 90.83594
+  response: 612F1056257CA5AD6
 - expected_values:
     COOPER_INT_MANIFOLD_P_P: 97.96875
   response: 612F1056257CA61F8
@@ -10,5 +10,5 @@ test_cases:
     COOPER_INT_MANIFOLD_P_P: 98.03125
   response: 612F1056257CA6208
 - expected_values:
-    COOPER_INT_MANIFOLD_P_P: 100.52344
-  response: 612F1056257CA6486
+    COOPER_INT_MANIFOLD_P_P: 101.08594
+  response: 612F1056257CA6516

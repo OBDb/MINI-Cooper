@@ -4,12 +4,12 @@ test_cases:
     COOPER_NORM_KNOCK_CTRL_4: 0
   response: |-
     612F11007624A3A0000
-    612F1214382FFFFFFFF
+    612F12140DBFFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_4: 0
   response: |-
     612F11007624A3A0000
-    612F1214E96FFFFFFFF
+    612F12147CFFFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_4: 0
   response: |-
@@ -19,17 +19,17 @@ test_cases:
     COOPER_NORM_KNOCK_CTRL_4: 0
   response: |-
     612F11007624A3A0000
-    612F121591FFFFFFFFF
-- expected_values:
-    COOPER_NORM_KNOCK_CTRL_4: 0
-  response: |-
-    612F11007624A3A0000
     612F1215E30FFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_4: 0
   response: |-
     612F11007624A3A0000
-    612F121885CFFFFFFFF
+    612F1217F2AFFFFFFFF
+- expected_values:
+    COOPER_NORM_KNOCK_CTRL_4: 0
+  response: |-
+    612F11007624A3A0000
+    612F12199B6FFFFFFFF
 - expected_values:
     COOPER_NORM_KNOCK_CTRL_4: 0.00488
   response: |-

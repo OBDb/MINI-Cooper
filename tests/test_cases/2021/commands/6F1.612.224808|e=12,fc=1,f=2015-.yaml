@@ -4,6 +4,9 @@ test_cases:
     COOPER_TGT_IDLE_SPD: 0
   response: 612F1056248080000
 - expected_values:
+    COOPER_TGT_IDLE_SPD: 363.5
+  response: 612F10562480805AE
+- expected_values:
     COOPER_TGT_IDLE_SPD: 400
   response: 612F1056248080640
 - expected_values:

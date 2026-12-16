@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     COOPER_OP_HOURS_CNT: 77028
   response: 612F10562583D3226
+- expected_values:
+    COOPER_OP_HOURS_CNT: 77040
+  response: 612F10562583D3228

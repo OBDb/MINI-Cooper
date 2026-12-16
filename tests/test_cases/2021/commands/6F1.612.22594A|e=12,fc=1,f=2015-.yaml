@@ -4,5 +4,5 @@ test_cases:
     COOPER_FUEL_TANK_LEVEL: 23
   response: 612F10462594A2E
 - expected_values:
-    COOPER_FUEL_TANK_LEVEL: 37.5
-  response: 612F10462594A4B
+    COOPER_FUEL_TANK_LEVEL: 41
+  response: 612F10462594A52

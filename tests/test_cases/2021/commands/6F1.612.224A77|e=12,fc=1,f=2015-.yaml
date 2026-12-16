@@ -4,26 +4,8 @@ test_cases:
     COOPER_OUTPUT_DUTY_TANK: 0
   response: 612F105624A770000
 - expected_values:
-    COOPER_OUTPUT_DUTY_TANK: 26.02539
-  response: 612F105624A7742A0
-- expected_values:
-    COOPER_OUTPUT_DUTY_TANK: 26.25732
-  response: 612F105624A774338
-- expected_values:
-    COOPER_OUTPUT_DUTY_TANK: 34.01794
-  response: 612F105624A775716
-- expected_values:
-    COOPER_OUTPUT_DUTY_TANK: 34.13086
-  response: 612F105624A775760
-- expected_values:
-    COOPER_OUTPUT_DUTY_TANK: 45.72144
-  response: 612F105624A77750C
-- expected_values:
     COOPER_OUTPUT_DUTY_TANK: 48.81744
   response: 612F105624A777CF9
-- expected_values:
-    COOPER_OUTPUT_DUTY_TANK: 94.74945
-  response: 612F105624A77F28F
 - expected_values:
     COOPER_OUTPUT_DUTY_TANK: 99.79706
   response: 612F105624A77FF7B

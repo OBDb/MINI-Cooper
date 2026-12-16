@@ -1,11 +1,11 @@
 command_id: 6F1.612.22452A|e=12,fc=1,f=2015-
 test_cases:
 - expected_values:
-    COOPER_TGT_EXH_SPREAD: 78.8
-  response: 612F10562452A0314
+    COOPER_TGT_EXH_SPREAD: 77
+  response: 612F10562452A0302
 - expected_values:
-    COOPER_TGT_EXH_SPREAD: 95.8
-  response: 612F10562452A03BE
+    COOPER_TGT_EXH_SPREAD: 101.6
+  response: 612F10562452A03F8
 - expected_values:
     COOPER_TGT_EXH_SPREAD: 103.6
   response: 612F10562452A040C

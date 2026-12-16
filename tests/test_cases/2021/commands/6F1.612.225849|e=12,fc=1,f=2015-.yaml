@@ -4,8 +4,8 @@ test_cases:
     COOPER_LAMBDA_PROBE_V: -0.93164
   response: 612F105625849000E
 - expected_values:
-    COOPER_LAMBDA_PROBE_V: -0.14551
-  response: 612F10562584900AF
+    COOPER_LAMBDA_PROBE_V: -0.11621
+  response: 612F10562584900B5
 - expected_values:
     COOPER_LAMBDA_PROBE_V: 0.48438
   response: 612F1056258490130
