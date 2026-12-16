@@ -1,0 +1,8 @@
+command_id: 6F1.612.224683|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_GEARBOX_INPUT_SPD: 0
+  response: 612F1056246830000
+- expected_values:
+    COOPER_GEARBOX_INPUT_SPD: 12.3526
+  response: 612F1056246830055

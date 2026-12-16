@@ -1,0 +1,5 @@
+command_id: 6F1.612.225845|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_HEATING_V_BEFORE_CAT: 0
+  response: 612F1056258450000

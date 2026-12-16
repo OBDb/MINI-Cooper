@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257C9|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_RAW_V_GPF_P_SENS_ADC: 933.2
+  response: 612F1056257C9123A
+- expected_values:
+    COOPER_RAW_V_GPF_P_SENS_ADC: 982.2
+  response: 612F1056257C9132F
+- expected_values:
+    COOPER_RAW_V_GPF_P_SENS_ADC: 1075
+  response: 612F1056257C914FF
+- expected_values:
+    COOPER_RAW_V_GPF_P_SENS_ADC: 1094.8
+  response: 612F1056257C91562

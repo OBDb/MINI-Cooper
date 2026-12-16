@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258D2|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_DAMPER_TGT_DEGREES: 0
+  response: 612F1056258D20000
+- expected_values:
+    COOPER_DAMPER_TGT_DEGREES: 0
+  response: 612F1056258D2001D
+- expected_values:
+    COOPER_DAMPER_TGT_DEGREES: 0
+  response: 612F1056258D200B3

@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257AD|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_AIR_MASS_FLOW_AIR: 0
+  response: 612F1056257AD0000
+- expected_values:
+    COOPER_AIR_MASS_FLOW_AIR: 7.9375
+  response: 612F1056257AD00FE
+- expected_values:
+    COOPER_AIR_MASS_FLOW_AIR: 10.90625
+  response: 612F1056257AD015D

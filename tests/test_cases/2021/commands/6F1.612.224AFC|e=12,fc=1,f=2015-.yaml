@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AFC|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_AAT_20_29_DEGREES: 86.88812
+  response: 612F105624AFCDE6F
+- expected_values:
+    COOPER_AAT_20_29_DEGREES: 86.88965
+  response: 612F105624AFCDE70

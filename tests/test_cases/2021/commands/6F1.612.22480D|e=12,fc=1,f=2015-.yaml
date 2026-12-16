@@ -1,0 +1,11 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ROAD_SLOPE: -5.5
+  response: 612F10562480D0492
+- expected_values:
+    COOPER_ROAD_SLOPE: -0.05
+  response: 612F10562480D04FF
+- expected_values:
+    COOPER_ROAD_SLOPE: 0
+  response: 612F10562480D0500

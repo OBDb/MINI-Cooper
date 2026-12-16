@@ -1,0 +1,5 @@
+command_id: 6F1.612.22460D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_SHUTDOWN_CORR: 0.996
+  response: 612F10562460D62A1

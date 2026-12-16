@@ -1,0 +1,11 @@
+command_id: 6F1.612.225882|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ENG_STARTING_T: -39.75
+  response: 612F1056258820B23
+- expected_values:
+    COOPER_ENG_STARTING_T: -39
+  response: 612F1056258820CF2
+- expected_values:
+    COOPER_ENG_STARTING_T: -38.25
+  response: 612F1056258820D18

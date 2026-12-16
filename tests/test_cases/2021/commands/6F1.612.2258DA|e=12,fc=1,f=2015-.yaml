@@ -1,0 +1,8 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_COORDINATED_TQ: 0
+  response: 612F1056258DA0000
+- expected_values:
+    COOPER_COORDINATED_TQ: 19.52057
+  response: 612F1056258DA31F9

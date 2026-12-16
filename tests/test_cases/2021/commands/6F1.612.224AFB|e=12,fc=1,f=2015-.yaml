@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AFB|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_AAT_3_19_DEGREES: 1.76544
+  response: 612F105624AFB0485

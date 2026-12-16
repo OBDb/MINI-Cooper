@@ -1,0 +1,11 @@
+command_id: 6F1.612.224ACE|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE0000
+- expected_values:
+    COOPER_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE001D
+- expected_values:
+    COOPER_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE00B3

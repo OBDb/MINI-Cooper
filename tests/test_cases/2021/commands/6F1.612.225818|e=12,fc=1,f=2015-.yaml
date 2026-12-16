@@ -1,0 +1,32 @@
+command_id: 6F1.612.225818|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 0
+  response: 612F10462581800
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 8
+  response: 612F10462581802
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 12
+  response: 612F10462581803
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 16
+  response: 612F10462581804
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 20
+  response: 612F10462581805
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 28
+  response: 612F10462581807
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 36
+  response: 612F10462581809
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 40
+  response: 612F1046258180A
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 44
+  response: 612F1046258180B
+- expected_values:
+    COOPER_AIR_MASS_FLOW: 60
+  response: 612F1046258180F

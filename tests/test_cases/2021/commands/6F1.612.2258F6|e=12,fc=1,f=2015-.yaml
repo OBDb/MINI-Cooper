@@ -1,0 +1,29 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_V_VVT_POS: 0.3
+  response: 612F1056258F60180
+- expected_values:
+    COOPER_TGT_V_VVT_POS: 0.9
+  response: 612F1056258F60480
+- expected_values:
+    COOPER_TGT_V_VVT_POS: 1.36484
+  response: 612F1056258F606D3
+- expected_values:
+    COOPER_TGT_V_VVT_POS: 1.51484
+  response: 612F1056258F60793
+- expected_values:
+    COOPER_TGT_V_VVT_POS: -2.72031
+  response: 612F1056258F6F266
+- expected_values:
+    COOPER_TGT_V_VVT_POS: -2.64922
+  response: 612F1056258F6F2C1
+- expected_values:
+    COOPER_TGT_V_VVT_POS: -2.42812
+  response: 612F1056258F6F3DC
+- expected_values:
+    COOPER_TGT_V_VVT_POS: -2.32344
+  response: 612F1056258F6F462
+- expected_values:
+    COOPER_TGT_V_VVT_POS: -2.25469
+  response: 612F1056258F6F4BA

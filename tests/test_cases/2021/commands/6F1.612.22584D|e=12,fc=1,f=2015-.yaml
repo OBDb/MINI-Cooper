@@ -1,0 +1,26 @@
+command_id: 6F1.612.22584D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 0
+  response: 612F10562584D0000
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 0.03945
+  response: 612F10562584D0065
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 1.10781
+  response: 612F10562584D0B14
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 1.14297
+  response: 612F10562584D0B6E
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 1.45312
+  response: 612F10562584D0E88
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 1.69414
+  response: 612F10562584D10F1
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 3.08555
+  response: 612F10562584D1EDB
+- expected_values:
+    COOPER_MASS_FLOW_TANK: 4.13672
+  response: 612F10562584D295E

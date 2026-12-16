@@ -1,0 +1,8 @@
+command_id: 6F1.612.224521|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_FUEL_MASS_FLOW: 0
+  response: 612F1056245210000
+- expected_values:
+    COOPER_FUEL_MASS_FLOW: 7
+  response: 612F1056245210046

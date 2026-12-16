@@ -1,0 +1,29 @@
+command_id: 6F1.612.22586D|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 12.2
+  response: 612F10462586D7A
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 12.3
+  response: 612F10462586D7B
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 12.6
+  response: 612F10462586D7E
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 13
+  response: 612F10462586D82
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 13.2
+  response: 612F10462586D84
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 14.2
+  response: 612F10462586D8E
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 14.6
+  response: 612F10462586D92
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 14.7
+  response: 612F10462586D93
+- expected_values:
+    COOPER_MAX_FROZEN_SUP_V: 14.8
+  response: 612F10462586D94

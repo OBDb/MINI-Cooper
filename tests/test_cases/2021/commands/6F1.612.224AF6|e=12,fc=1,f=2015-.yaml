@@ -1,0 +1,11 @@
+command_id: 6F1.612.224AF6|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_GEARBOX_T_80_109: 32.13348
+  response: 612F105624AF65243
+- expected_values:
+    COOPER_GEARBOX_T_80_109: 32.13501
+  response: 612F105624AF65244
+- expected_values:
+    COOPER_GEARBOX_T_80_109: 32.13654
+  response: 612F105624AF65245

@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_FUEL_T: 13.5
+  response: 612F104624AD552
+- expected_values:
+    COOPER_FUEL_T: 48.75
+  response: 612F104624AD581

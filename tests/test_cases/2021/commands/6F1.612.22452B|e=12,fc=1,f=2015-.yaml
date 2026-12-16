@@ -1,0 +1,11 @@
+command_id: 6F1.612.22452B|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_INT_SPREAD: 57.5
+  response: 612F10562452B023F
+- expected_values:
+    COOPER_TGT_INT_SPREAD: 73.5
+  response: 612F10562452B02DF
+- expected_values:
+    COOPER_TGT_INT_SPREAD: 104.2
+  response: 612F10562452B0412

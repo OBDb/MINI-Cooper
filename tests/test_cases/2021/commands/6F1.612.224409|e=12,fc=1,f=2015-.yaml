@@ -1,0 +1,11 @@
+command_id: 6F1.612.224409|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_UNFILTERED_OIL_LEVEL: 9.66797
+  response: 612F1056244092130
+- expected_values:
+    COOPER_UNFILTERED_OIL_LEVEL: 12.30469
+  response: 612F1056244092AEA
+- expected_values:
+    COOPER_UNFILTERED_OIL_LEVEL: 16.40625
+  response: 612F105624409385C

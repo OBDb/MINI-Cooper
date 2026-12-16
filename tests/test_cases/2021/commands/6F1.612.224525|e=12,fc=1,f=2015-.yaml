@@ -1,0 +1,11 @@
+command_id: 6F1.612.224525|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_HOMOGENEOUS_FUEL_4: 0
+  response: 612F1056245250000
+- expected_values:
+    COOPER_TGT_HOMOGENEOUS_FUEL_4: 16.25381
+  response: 612F10562452502FF
+- expected_values:
+    COOPER_TGT_HOMOGENEOUS_FUEL_4: 32.78311
+  response: 612F105624525060B

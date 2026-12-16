@@ -1,0 +1,11 @@
+command_id: 6F1.612.224507|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_EXH_CAM_FLANK_ANG: 0
+  response: 612F1056245070000
+- expected_values:
+    COOPER_EXH_CAM_FLANK_ANG: 1075.1
+  response: 612F10562450729FF
+- expected_values:
+    COOPER_EXH_CAM_FLANK_ANG: 2763.1
+  response: 612F1056245076BEF

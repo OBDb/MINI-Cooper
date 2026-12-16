@@ -1,0 +1,8 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_CYL_HEAD_T_RAW: 33.16
+  response: 612F1056259580BF7
+- expected_values:
+    COOPER_CYL_HEAD_T_RAW: 60.46
+  response: 612F1056259580D08

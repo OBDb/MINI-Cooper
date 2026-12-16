@@ -1,0 +1,14 @@
+command_id: 6F1.612.224A31|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_UNEVEN_RUNNING_CYL_2: 0.33391
+  response: 612F105624A31002F
+- expected_values:
+    COOPER_UNEVEN_RUNNING_CYL_2: 5.52729
+  response: 612F105624A31030A
+- expected_values:
+    COOPER_UNEVEN_RUNNING_CYL_2: -1.06567
+  response: 612F105624A31FF6A
+- expected_values:
+    COOPER_UNEVEN_RUNNING_CYL_2: -0.08525
+  response: 612F105624A31FFF4

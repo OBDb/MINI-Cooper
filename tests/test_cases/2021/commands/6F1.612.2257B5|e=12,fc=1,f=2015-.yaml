@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257B5|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_GEN_SPD: 0
+  response: 612F1056257B50000
+- expected_values:
+    COOPER_GEN_SPD: 5349
+  response: 612F1056257B514E5
+- expected_values:
+    COOPER_GEN_SPD: 6251
+  response: 612F1056257B5186B

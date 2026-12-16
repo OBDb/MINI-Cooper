@@ -1,0 +1,11 @@
+command_id: 6F1.612.22594C|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_FUEL_T_SENS_MODEL_OR: -39.75
+  response: 612F10562594C0B23
+- expected_values:
+    COOPER_FUEL_T_SENS_MODEL_OR: -39.75
+  response: 612F10562594C0BFD
+- expected_values:
+    COOPER_FUEL_T_SENS_MODEL_OR: -39
+  response: 612F10562594C0C13

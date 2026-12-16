@@ -1,0 +1,8 @@
+command_id: 6F1.612.2259FD|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_TGT_IGN_ANG_TQ: 0
+  response: 612F1046259FD00
+- expected_values:
+    COOPER_TGT_IGN_ANG_TQ: -6
+  response: 612F1046259FDF8

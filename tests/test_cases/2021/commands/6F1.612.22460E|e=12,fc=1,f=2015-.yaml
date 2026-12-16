@@ -1,0 +1,11 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_DIST_STARTING: 35.54
+  response: 612F10562460E845D
+- expected_values:
+    COOPER_DIST_STARTING: 36.172
+  response: 612F10562460E84FB
+- expected_values:
+    COOPER_DIST_STARTING: 36.196
+  response: 612F10562460E8501

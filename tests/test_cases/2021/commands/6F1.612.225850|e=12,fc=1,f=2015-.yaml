@@ -1,0 +1,14 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_ECT_SENS_SIG_V: 41.51855
+  response: 612F1056258502137
+- expected_values:
+    COOPER_ECT_SENS_SIG_V: 46.17676
+  response: 612F10562585024F1
+- expected_values:
+    COOPER_ECT_SENS_SIG_V: 46.29395
+  response: 612F1056258502509
+- expected_values:
+    COOPER_ECT_SENS_SIG_V: 85.55176
+  response: 612F1056258504471

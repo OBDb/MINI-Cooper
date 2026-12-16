@@ -1,0 +1,14 @@
+command_id: 6F1.612.22584E|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_V_THROTTLE_VLV_1: 0.64087
+  response: 612F10562584E020D
+- expected_values:
+    COOPER_V_THROTTLE_VLV_1: 0.84961
+  response: 612F10562584E02B8
+- expected_values:
+    COOPER_V_THROTTLE_VLV_1: 0.94849
+  response: 612F10562584E0309
+- expected_values:
+    COOPER_V_THROTTLE_VLV_1: 1.26587
+  response: 612F10562584E040D

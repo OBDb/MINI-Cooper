@@ -1,0 +1,22 @@
+command_id: 6F1.612.225784|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_OP_TIME_SINCE_LAST: 1443
+  response: |-
+    612F110076257840000
+    612F12105A3FFFFFFFF
+- expected_values:
+    COOPER_OP_TIME_SINCE_LAST: 1632
+  response: |-
+    612F110076257840000
+    612F1210660FFFFFFFF
+- expected_values:
+    COOPER_OP_TIME_SINCE_LAST: 1694
+  response: |-
+    612F110076257840000
+    612F121069EFFFFFFFF
+- expected_values:
+    COOPER_OP_TIME_SINCE_LAST: 1934
+  response: |-
+    612F110076257840000
+    612F121078EFFFFFFFF

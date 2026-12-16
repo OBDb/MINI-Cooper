@@ -1,0 +1,23 @@
+command_id: 6F1.612.2257A9|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 0
+  response: 612F1056257A90000
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 0.1
+  response: 612F1056257A90001
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 0.2
+  response: 612F1056257A90002
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 0.3
+  response: 612F1056257A90003
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 0.5
+  response: 612F1056257A90005
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 0.6
+  response: 612F1056257A90006
+- expected_values:
+    COOPER_RAW_P_GPF_P_SENS: 1
+  response: 612F1056257A9000A

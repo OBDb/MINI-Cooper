@@ -1,0 +1,11 @@
+command_id: 6F1.612.224654|e=12,fc=1,f=2015-
+test_cases:
+- expected_values:
+    COOPER_RAW_ELEC_WASTEGATE: 1.27539
+  response: 612F105624654051A
+- expected_values:
+    COOPER_RAW_ELEC_WASTEGATE: 6.48047
+  response: 612F10562465419EC
+- expected_values:
+    COOPER_RAW_ELEC_WASTEGATE: 7.43359
+  response: 612F1056246541DBC
