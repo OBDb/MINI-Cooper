@@ -1813,7 +1813,7 @@
     {"id": "COOPER_TP_SET_RR",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000,               "sign": true,                   "unit": "bars"   },                                         "name": "Rear right tire pressure, set point"},
     {"id": "COOPER_TPMS_BAT_RR", "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                           "unit": "scalar" },                                         "name": "Rear right tire sensor battery life, months"}
   ]},
-{ "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "cmd": {"22": "DB57"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "6F1", "rax": "630", "eax": "30", "fcm1": true, "cmd": {"22": "DB57"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
   "signals": [
     {"id": "COOPER_B_MODE", "path": "Transmission", "fmt": {"bix": 32, "len": 1, "max": 1, "unit": "offon" }, "name": "B mode, strong regeneration", "description": "Byte 4 is FF in B and 00 otherwise. The ECU does not answer while DC charging. Layout and readings from the iX1."}
   ]},
