@@ -1,0 +1,14 @@
+command_id: 6F1.660.22D107|e=60,fc=1,f=2014-
+test_cases:
+- expected_values:
+    COOPER_VSS: 0
+  response: 660F10562D1070000
+- expected_values:
+    COOPER_VSS: 26.8
+  response: 660F10562D107010C
+- expected_values:
+    COOPER_VSS: 38
+  response: 660F10562D107017C
+- expected_values:
+    COOPER_VSS: 56.9
+  response: 660F10562D1070239
