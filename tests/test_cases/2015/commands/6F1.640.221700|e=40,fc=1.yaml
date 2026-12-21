@@ -5,3 +5,8 @@ test_cases:
   response: |-
     640F110076217000001
     640F121A795FFFFFFFF
+- expected_values:
+    COOPER_ODO_2: 141702
+  response: |-
+    640F110076217000002
+    640F1212986FFFFFFFF

@@ -1,6 +1,11 @@
 command_id: 6F1.640.221700|e=40,fc=1
 test_cases:
 - expected_values:
+    COOPER_ODO_2: 177127
+  response: |-
+    640F110076217000002
+    640F121B3E7FFFFFFFF
+- expected_values:
     COOPER_ODO_2: 185358
   response: |-
     640F110076217000002

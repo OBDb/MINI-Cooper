@@ -1,0 +1,10 @@
+command_id: 6F1.618.22DA37|e=18,fc=1
+test_cases:
+- expected_values:
+    COOPER_TIME_D: 21981875
+    COOPER_TIME_M: 4304
+    COOPER_TIME_S: 95190
+  response: |-
+    618F1100F62DA37014F
+    618F1216AB3000173D6
+    618F122000010D0FFFF

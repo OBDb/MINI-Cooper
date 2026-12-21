@@ -1,0 +1,23 @@
+command_id: 6F1.660.22D112|e=60,fc=1,f=2014-
+test_cases:
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D1126466
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D1126467
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D112646A
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D112646E
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D112646F
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D1126470
+- expected_values:
+    COOPER_AAT: 10
+  response: 660F10562D1126472

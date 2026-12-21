@@ -1,14 +1,14 @@
 command_id: 6F1.612.22586F|e=12,fc=1
 test_cases:
 - expected_values:
-    COOPER_EOP: 1.056
-  response: 612F10562586F0420
+    COOPER_EOP: 0.995
+  response: 612F10562586F03E3
 - expected_values:
-    COOPER_EOP: 1.069
-  response: 612F10562586F042D
+    COOPER_EOP: 2.814
+  response: 612F10562586F0AFE
 - expected_values:
-    COOPER_EOP: 1.081
-  response: 612F10562586F0439
+    COOPER_EOP: 2.839
+  response: 612F10562586F0B17
 - expected_values:
-    COOPER_EOP: 1.325
-  response: 612F10562586F052D
+    COOPER_EOP: 3.18
+  response: 612F10562586F0C6C

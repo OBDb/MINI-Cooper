@@ -18,3 +18,9 @@ test_cases:
   response: |-
     660F1100B62D10D0000
     660F121C8A90000C8A9
+- expected_values:
+    COOPER_ODO: 356483
+    COOPER_ODO_ALT: 356483
+  response: |-
+    660F1100B62D10D0005
+    660F121708300057083

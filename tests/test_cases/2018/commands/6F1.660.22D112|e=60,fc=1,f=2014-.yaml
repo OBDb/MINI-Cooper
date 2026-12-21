@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     COOPER_AAT: 10.5
   response: 660F10562D1126566
+- expected_values:
+    COOPER_AAT: 24.5
+  response: 660F10562D1128189
+- expected_values:
+    COOPER_AAT: 24.5
+  response: 660F10562D112818A
+- expected_values:
+    COOPER_AAT: 24.5
+  response: 660F10562D112818B
